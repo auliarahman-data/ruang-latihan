@@ -1,0 +1,534 @@
+{
+ "id": "UAS-PAI-P6",
+ "mapel": "PAI",
+ "kelas": 3,
+ "folder": "Latihan UAS",
+ "bab": "UAS",
+ "judulBab": "Latihan UAS Semester 1",
+ "paket": 6,
+ "sumber": "Kisi-kisi ASAS Semester 1 PAI kelas III; buku PAI kelas III Bab 4 hlm. 36-42; disusun dari kesalahan Latihan UAS PAI P1, P2, P5",
+ "dibuat": "2026-11-29",
+ "uji": false,
+ "mk": {
+  "PAI-arti-niat-tertukar": "Bagian arti niat puasa Ramadan tertukar atau keliru",
+  "PAI-arti-sifat-tertukar": "Arti satu sifat wajib Allah tertukar dengan sifat wajib lain",
+  "PAI-dengar-tanpa-taat": "Mendengarkan nasihat dianggap cukup tanpa menaatinya",
+  "PAI-hari-haram-tertukar": "Hari yang diharamkan berpuasa tidak dikenali",
+  "PAI-jenis-sifat-tertukar": "Sifat wajib, mustahil, jaiz, dan Asmaul Husna tertukar",
+  "PAI-rukun-sunnah": "Rukun/wajib dan amalan sunnah puasa tertukar",
+  "PAI-sumber-ilmu": "Sumber ilmu dianggap guru, buku, atau diri sendiri, bukan Allah Swt.",
+  "PAI-surah-tertukar": "Surah dan isinya tertukar (Al-'Alaq, Al-Baqarah 183, ayat berbakti)",
+  "PAI-syarat-rukun": "Syarat puasa dan rukun puasa tertukar",
+  "PAI-wajib-mustahil-tertukar": "Sifat wajib dan sifat mustahil Allah tertukar",
+  "PAI-wajib-sah-tertukar": "Syarat wajib dan syarat sah puasa tertukar"
+ },
+ "pg": [
+  {
+   "id": "P01",
+   "sub": "QS Al-'Alaq ayat 1-5",
+   "lv": "C2",
+   "q": "Dina pandai membaca karena belajar dari guru dan buku. Menurut surah Al-'Alaq ayat 1-5, yang sebenarnya memberi semua ilmu itu adalah ....",
+   "o": [
+    "Allah Swt.",
+    "guru Dina",
+    "buku pelajaran",
+    "Dina sendiri"
+   ],
+   "m": [
+    null,
+    "PAI-sumber-ilmu",
+    "PAI-sumber-ilmu",
+    "PAI-sumber-ilmu"
+   ],
+   "e": "Guru dan buku adalah perantara. Ayat 4-5: Allah yang mengajar manusia dan mengajarkan apa yang tidak diketahuinya."
+  },
+  {
+   "id": "P02",
+   "sub": "QS Al-'Alaq ayat 1-5",
+   "lv": "C2",
+   "q": "Wahyu yang PERTAMA kali diterima Nabi Muhammad saw. adalah ....",
+   "o": [
+    "surah Al-'Alaq ayat 1-5",
+    "surah Al-Baqarah ayat 183",
+    "surah Luqman ayat 14",
+    "surah Al-Isra' ayat 23"
+   ],
+   "m": [
+    null,
+    "PAI-surah-tertukar",
+    "PAI-surah-tertukar",
+    "PAI-surah-tertukar"
+   ],
+   "e": "Wahyu pertama adalah surah Al-'Alaq ayat 1-5."
+  },
+  {
+   "id": "P03",
+   "sub": "QS Al-'Alaq ayat 1-5",
+   "lv": "C1",
+   "q": "Surah Al-'Alaq ayat 4 menyebut pena. Pena adalah alat untuk ....",
+   "o": [
+    "menulis",
+    "makan",
+    "bermain bola",
+    "tidur"
+   ],
+   "m": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "e": "Ayat 4: Allah mengajar manusia dengan perantaraan pena. Pena dipakai untuk menulis."
+  },
+  {
+   "id": "P04",
+   "sub": "Sifat Allah dan Asmaul Husna",
+   "lv": "C2",
+   "q": "Pasangan sifat wajib dan sifat mustahil (lawannya) yang benar adalah ....",
+   "o": [
+    "Wujud (ada) dan 'Adam (tidak ada)",
+    "Wujud (ada) dan Fana' (rusak)",
+    "Qidam (terdahulu) dan 'Adam (tidak ada)",
+    "Baqa' (kekal) dan 'Adam (tidak ada)"
+   ],
+   "m": [
+    null,
+    "PAI-wajib-mustahil-tertukar",
+    "PAI-wajib-mustahil-tertukar",
+    "PAI-wajib-mustahil-tertukar"
+   ],
+   "e": "Wujud lawannya 'Adam. Qidam lawannya Huduts. Baqa' lawannya Fana'."
+  },
+  {
+   "id": "P05",
+   "sub": "Sifat Allah dan Asmaul Husna",
+   "lv": "C2",
+   "q": "Qiyamuhu binafsihi (berdiri sendiri) adalah sifat ...., sedangkan Ihtiyaju lighairihi (membutuhkan yang lain) adalah sifat ....",
+   "o": [
+    "wajib; mustahil",
+    "mustahil; wajib",
+    "jaiz; wajib",
+    "wajib; jaiz"
+   ],
+   "m": [
+    null,
+    "PAI-wajib-mustahil-tertukar",
+    "PAI-jenis-sifat-tertukar",
+    "PAI-jenis-sifat-tertukar"
+   ],
+   "e": "Qiyamuhu binafsihi pasti ada pada Allah (wajib). Ihtiyaju lighairihi tidak mungkin ada pada Allah (mustahil)."
+  },
+  {
+   "id": "P06",
+   "sub": "Sifat Allah dan Asmaul Husna",
+   "lv": "C1",
+   "q": "Sifat yang TIDAK MUNGKIN ada pada Allah disebut sifat ....",
+   "o": [
+    "mustahil",
+    "wajib",
+    "jaiz",
+    "makhluk"
+   ],
+   "m": [
+    null,
+    "PAI-wajib-mustahil-tertukar",
+    "PAI-jenis-sifat-tertukar",
+    null
+   ],
+   "e": "Wajib: pasti ada pada Allah. Mustahil: tidak mungkin ada. Jaiz: boleh berbuat atau tidak."
+  },
+  {
+   "id": "P07",
+   "sub": "Sifat Allah dan Asmaul Husna",
+   "lv": "C2",
+   "q": "Yang termasuk sifat MUSTAHIL bagi Allah adalah ....",
+   "o": [
+    "Mumatsalatu lil hawaditsi",
+    "Mukhalafatu lil hawaditsi",
+    "Qiyamuhu binafsihi",
+    "Wujud"
+   ],
+   "m": [
+    null,
+    "PAI-wajib-mustahil-tertukar",
+    "PAI-wajib-mustahil-tertukar",
+    "PAI-wajib-mustahil-tertukar"
+   ],
+   "e": "Mumatsalatu lil hawaditsi (sama dengan makhluk) adalah sifat mustahil. Mukhalafatu lil hawaditsi (berbeda dengan makhluk) adalah sifat wajib."
+  },
+  {
+   "id": "P08",
+   "sub": "Sifat Allah dan Asmaul Husna",
+   "lv": "C2",
+   "q": "Qidam dan Qiyamuhu binafsihi sama-sama diawali huruf Q. Qidam artinya ...., sedangkan Qiyamuhu binafsihi artinya ....",
+   "o": [
+    "terdahulu; berdiri sendiri",
+    "berdiri sendiri; terdahulu",
+    "kekal; ada",
+    "ada; kekal"
+   ],
+   "m": [
+    null,
+    "PAI-arti-sifat-tertukar",
+    "PAI-arti-sifat-tertukar",
+    "PAI-arti-sifat-tertukar"
+   ],
+   "e": "Qidam: terdahulu, tidak ada permulaannya. Qiyamuhu binafsihi: berdiri sendiri, tidak butuh bantuan."
+  },
+  {
+   "id": "P09",
+   "sub": "Sifat Allah dan Asmaul Husna",
+   "lv": "C2",
+   "q": "Ayah membelikan adik sepatu baru tanpa meminta balasan. Ayah meneladani Asmaul Husna ....",
+   "o": [
+    "Al-Wahhab (Maha Pemberi)",
+    "Al-Malik (Maha Merajai)",
+    "Al-Quddus (Maha Suci)",
+    "As-Salam (Maha Pemberi Keselamatan)"
+   ],
+   "m": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "e": "Memberi tanpa mengharap balasan sesuai dengan Al-Wahhab, Allah Maha Pemberi."
+  },
+  {
+   "id": "P10",
+   "sub": "Berbakti dan menghormati",
+   "lv": "C1",
+   "q": "Bu guru bertanya, \"Apa isi QS Luqman ayat 14?\" Jawaban yang benar adalah ....",
+   "o": [
+    "perintah berbuat baik kepada kedua orang tua",
+    "sifat jaiz Allah",
+    "kewajiban berpuasa Ramadan",
+    "perintah membaca"
+   ],
+   "m": [
+    null,
+    "PAI-surah-tertukar",
+    "PAI-surah-tertukar",
+    "PAI-surah-tertukar"
+   ],
+   "e": "QS Luqman ayat 14 berisi perintah berbuat baik kepada kedua orang tua. Kata kuncinya: Luqman = orang tua."
+  },
+  {
+   "id": "P11",
+   "sub": "Berbakti dan menghormati",
+   "lv": "C2",
+   "q": "Budi baru belajar QS Luqman ayat 14. Sikap Budi yang sesuai dengan isi ayat itu adalah ....",
+   "o": [
+    "membantu dan menaati ayah dan ibu",
+    "menghafal nama-nama sifat Allah",
+    "rajin menulis dengan pena",
+    "berpuasa Senin dan Kamis"
+   ],
+   "m": [
+    null,
+    "PAI-surah-tertukar",
+    "PAI-surah-tertukar",
+    null
+   ],
+   "e": "QS Luqman ayat 14 memerintahkan berbuat baik kepada kedua orang tua, misalnya membantu dan menaati mereka."
+  },
+  {
+   "id": "P12",
+   "sub": "Berbakti dan menghormati",
+   "lv": "C3",
+   "q": "Ibu menasihati Rafi agar tidur lebih awal. Sikap Rafi yang menunjukkan berbakti adalah ....",
+   "o": [
+    "mendengarkan, lalu segera tidur",
+    "mendengarkan, tetapi tetap bermain gawai",
+    "pura-pura tidak mendengar",
+    "membantah dengan suara keras"
+   ],
+   "m": [
+    null,
+    "PAI-dengar-tanpa-taat",
+    null,
+    null
+   ],
+   "e": "Berbakti bukan hanya mendengarkan nasihat, tetapi juga menaatinya."
+  },
+  {
+   "id": "P13",
+   "sub": "Puasa Ramadan",
+   "lv": "C2",
+   "q": "Arti niat puasa Ramadan yang benar adalah ....",
+   "o": [
+    "Aku berniat puasa esok hari untuk menunaikan kewajiban pada bulan Ramadan tahun ini karena Allah Ta'ala",
+    "Aku berniat puasa tahun ini untuk menunaikan kewajiban pada bulan Ramadan esok hari karena Allah Ta'ala",
+    "Aku berniat puasa esok hari untuk menunaikan sunnah pada bulan Ramadan tahun ini karena Allah Ta'ala",
+    "Aku berniat puasa esok hari untuk menunaikan kewajiban pada bulan Ramadan tahun ini karena ingin dipuji"
+   ],
+   "m": [
+    null,
+    "PAI-arti-niat-tertukar",
+    "PAI-arti-niat-tertukar",
+    "PAI-arti-niat-tertukar"
+   ],
+   "e": "Arti niat puasa Ramadan: \"Aku berniat puasa esok hari untuk menunaikan kewajiban pada bulan Ramadan tahun ini karena Allah Ta'ala.\""
+  },
+  {
+   "id": "P14",
+   "sub": "Puasa Ramadan",
+   "lv": "C2",
+   "q": "Dalam arti niat puasa Ramadan ada kata \"esok hari\". Artinya, niat itu dibaca ....",
+   "o": [
+    "sebelum puasa dimulai, yaitu pada malam hari",
+    "siang hari ketika sedang berpuasa",
+    "sore hari ketika berbuka",
+    "pada hari raya Idulfitri"
+   ],
+   "m": [
+    null,
+    "PAI-arti-niat-tertukar",
+    "PAI-arti-niat-tertukar",
+    "PAI-arti-niat-tertukar"
+   ],
+   "e": "Kita berniat untuk puasa esok hari, jadi niat dibaca pada malam hari sebelum fajar."
+  },
+  {
+   "id": "P15",
+   "sub": "Puasa Ramadan",
+   "lv": "C2",
+   "q": "Bagian \"karena Allah Ta'ala\" dalam arti niat puasa mengajarkan bahwa kita berpuasa ....",
+   "o": [
+    "ikhlas hanya untuk Allah",
+    "supaya dipuji teman",
+    "supaya mendapat hadiah",
+    "karena takut dimarahi"
+   ],
+   "m": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "e": "Karena Allah Ta'ala artinya kita berpuasa ikhlas, hanya mengharap rida Allah."
+  },
+  {
+   "id": "P16",
+   "sub": "Puasa Ramadan",
+   "lv": "C2",
+   "q": "Jika salah satu dari dua hal ini ditinggalkan, puasa tidak sah: niat, serta menahan diri dari makan, minum, dan hal lain yang membatalkan. Dua hal itu disebut .... puasa.",
+   "o": [
+    "rukun",
+    "syarat wajib",
+    "syarat sah",
+    "sunnah"
+   ],
+   "m": [
+    null,
+    "PAI-syarat-rukun",
+    "PAI-syarat-rukun",
+    "PAI-rukun-sunnah"
+   ],
+   "e": "Rukun puasa ada dua: niat dan menahan diri dari hal yang membatalkan puasa."
+  },
+  {
+   "id": "P17",
+   "sub": "Puasa Ramadan",
+   "lv": "C2",
+   "q": "Sudah balig, berakal sehat, dan mampu berpuasa termasuk .... puasa.",
+   "o": [
+    "syarat wajib",
+    "syarat sah",
+    "rukun",
+    "sunnah"
+   ],
+   "m": [
+    null,
+    "PAI-wajib-sah-tertukar",
+    "PAI-syarat-rukun",
+    "PAI-rukun-sunnah"
+   ],
+   "e": "Syarat wajib puasa: beragama Islam, sudah balig, berakal sehat, dan mampu."
+  },
+  {
+   "id": "P18",
+   "sub": "Puasa Ramadan",
+   "lv": "C3",
+   "q": "Adik belum balig, tetapi sudah bisa membedakan yang baik dan yang buruk. Puasa adik sudah sah walaupun belum wajib, karena adik sudah memenuhi .... puasa.",
+   "o": [
+    "syarat sah",
+    "syarat wajib",
+    "rukun",
+    "sunnah"
+   ],
+   "m": [
+    null,
+    "PAI-wajib-sah-tertukar",
+    "PAI-syarat-rukun",
+    "PAI-rukun-sunnah"
+   ],
+   "e": "Syarat sah puasa: beragama Islam, mumayiz, suci dari haid dan nifas, dan berpuasa di waktu yang diperbolehkan."
+  },
+  {
+   "id": "P19",
+   "sub": "Puasa Ramadan",
+   "lv": "C3",
+   "q": "Rina bangun kesiangan sehingga tidak sempat makan sahur. Ia sudah berniat pada malam hari dan menahan diri sampai Magrib. Puasa Rina ....",
+   "o": [
+    "tetap sah, karena sahur adalah sunnah",
+    "tidak sah, karena sahur adalah rukun",
+    "batal dan harus diganti",
+    "berubah menjadi puasa sunnah"
+   ],
+   "m": [
+    null,
+    "PAI-rukun-sunnah",
+    "PAI-rukun-sunnah",
+    "PAI-rukun-sunnah"
+   ],
+   "e": "Sahur adalah sunnah, bukan rukun. Karena niat dan menahan diri sudah dilakukan, puasa Rina tetap sah."
+  },
+  {
+   "id": "P20",
+   "sub": "Puasa Ramadan",
+   "lv": "C3",
+   "q": "Ali sakit demam sehingga tidak berpuasa Ramadan selama dua hari. Yang harus Ali lakukan adalah ....",
+   "o": [
+    "mengganti puasanya di hari lain setelah sembuh",
+    "tidak perlu mengganti puasanya",
+    "berpuasa dua kali dalam satu hari",
+    "menggantinya pada hari raya Iduladha"
+   ],
+   "m": [
+    null,
+    null,
+    null,
+    "PAI-hari-haram-tertukar"
+   ],
+   "e": "Orang yang sakit boleh tidak berpuasa, tetapi wajib menggantinya di hari lain. Hari raya Iduladha justru diharamkan untuk berpuasa."
+  }
+ ],
+ "isian": [
+  {
+   "id": "I21",
+   "sub": "Puasa Ramadan",
+   "lv": "C1",
+   "q": "Niat puasa dibaca pada malam hari. Karena itu, dalam arti niat kita berkata berniat puasa .... hari (hari berikutnya).",
+   "k": [
+    "esok",
+    "besok"
+   ],
+   "a": "esok",
+   "e": "Arti niat puasa Ramadan: \"Aku berniat puasa esok hari untuk menunaikan kewajiban pada bulan Ramadan tahun ini karena Allah Ta'ala.\"",
+   "w": {
+    "tahun": "PAI-arti-niat-tertukar",
+    "bulan": "PAI-arti-niat-tertukar"
+   }
+  },
+  {
+   "id": "I22",
+   "sub": "Puasa Ramadan",
+   "lv": "C1",
+   "q": "Puasa yang kita niatkan adalah puasa Ramadan tahun .... (bukan tahun lalu atau tahun depan).",
+   "k": [
+    "ini"
+   ],
+   "a": "ini",
+   "e": "Arti niat puasa Ramadan: \"Aku berniat puasa esok hari untuk menunaikan kewajiban pada bulan Ramadan tahun ini karena Allah Ta'ala.\"",
+   "w": {
+    "esok": "PAI-arti-niat-tertukar",
+    "depan": "PAI-arti-niat-tertukar",
+    "lalu": "PAI-arti-niat-tertukar"
+   }
+  },
+  {
+   "id": "I23",
+   "sub": "Sifat Allah dan Asmaul Husna",
+   "lv": "C1",
+   "q": "Asmaul Husna Al-Wahhab artinya Allah Maha Pemberi. Allah memberi kita mata, telinga, dan rezeki tanpa meminta ....",
+   "k": [
+    "balasan",
+    "imbalan",
+    "bayaran",
+    "upah"
+   ],
+   "a": "balasan",
+   "e": "Al-Wahhab: Allah Maha Pemberi, memberi nikmat tanpa mengharap balasan."
+  },
+  {
+   "id": "I24",
+   "sub": "Puasa Ramadan",
+   "lv": "C2",
+   "q": "Makan sahur, salat Tarawih, dan tadarus bukan rukun puasa. Semuanya adalah amalan .... di bulan Ramadan.",
+   "k": [
+    "sunnah",
+    "sunah",
+    "sunat"
+   ],
+   "a": "sunnah",
+   "e": "Rukun puasa hanya dua: niat dan menahan diri. Sahur, tarawih, dan tadarus adalah amalan sunnah.",
+   "w": {
+    "rukun": "PAI-rukun-sunnah",
+    "wajib": "PAI-rukun-sunnah"
+   }
+  },
+  {
+   "id": "I25",
+   "sub": "Puasa Ramadan",
+   "lv": "C2",
+   "q": "Rafi berpuasa untuk menaati perintah Allah dan menjauhi larangan-Nya. Menurut QS Al-Baqarah ayat 183, tujuan puasa adalah agar kita menjadi orang yang ....",
+   "k": [
+    "bertakwa",
+    "takwa",
+    "bertaqwa",
+    "taqwa"
+   ],
+   "a": "bertakwa",
+   "e": "QS Al-Baqarah ayat 183: puasa diwajibkan agar kita bertakwa."
+  },
+  {
+   "id": "I26",
+   "sub": "Berbakti dan menghormati",
+   "lv": "C1",
+   "q": "QS Luqman ayat 14 memerintahkan kita berbuat .... kepada kedua orang tua.",
+   "k": [
+    "baik",
+    "kebaikan"
+   ],
+   "a": "baik",
+   "e": "QS Luqman ayat 14 berisi perintah berbuat baik kepada kedua orang tua."
+  },
+  {
+   "id": "I27",
+   "sub": "Sifat Allah dan Asmaul Husna",
+   "lv": "C2",
+   "q": "Sifat wajib Qidam artinya terdahulu. Lawannya adalah sifat mustahil .... yang artinya baru.",
+   "k": [
+    "huduts",
+    "hudus",
+    "hudust",
+    "hudut",
+    "hudutsu"
+   ],
+   "a": "Huduts",
+   "e": "Qidam (terdahulu) lawannya Huduts (baru).",
+   "w": {
+    "fana": "PAI-wajib-mustahil-tertukar",
+    "adam": "PAI-wajib-mustahil-tertukar",
+    "qidam": "PAI-wajib-mustahil-tertukar"
+   }
+  },
+  {
+   "id": "I28",
+   "sub": "QS Al-'Alaq ayat 1-5",
+   "lv": "C1",
+   "q": "Malaikat Jibril membawa wahyu pertama, surah Al-'Alaq ayat 1-5, kepada Nabi Muhammad saw. di Gua ....",
+   "k": [
+    "hira",
+    "hiro"
+   ],
+   "a": "Hira",
+   "e": "Wahyu pertama turun di Gua Hira, dekat kota Mekah.",
+   "w": {
+    "tsur": "PAI-surah-tertukar",
+    "uhud": "PAI-surah-tertukar"
+   }
+  }
+ ]
+}
