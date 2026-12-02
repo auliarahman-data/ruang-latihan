@@ -6,7 +6,7 @@
  "bab": "UAS",
  "judulBab": "Latihan UAS Semester 1",
  "paket": 2,
- "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 (belum difoto) dan Bab 2 hlm. 31-63",
+ "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 hlm. 1-27 (dicocokkan dengan foto 2 Des 2026) dan Bab 2 hlm. 31-63",
  "dibuat": "2026-11-23",
  "uji": false,
  "mk": {
@@ -25,8 +25,8 @@
    "lv": "C1",
    "q": "Sila kedua Pancasila dilambangkan dengan ....",
    "o": [
-    "rantai",
-    "bintang",
+    "rantai emas",
+    "bintang emas",
     "padi dan kapas",
     "pohon beringin"
    ],
@@ -36,7 +36,7 @@
     "PPKN-lambang-sila-tertukar",
     "PPKN-lambang-sila-tertukar"
    ],
-   "e": "Sila kedua dilambangkan dengan rantai."
+   "e": "Sila kedua dilambangkan dengan rantai emas yang tidak terputus."
   },
   {
    "id": "P02",
@@ -120,10 +120,10 @@
    "lv": "C2",
    "q": "Contoh pengamalan sila kelima di sekolah adalah ....",
    "o": [
-    "bergiliran memakai ayunan di taman sekolah",
-    "memakai ayunan sendirian sampai bel berbunyi",
-    "mendorong teman agar turun dari ayunan",
-    "merusak ayunan supaya tidak dipakai teman"
+    "bersedekah kepada teman yang kurang mampu",
+    "mengejek teman yang tidak punya uang saku",
+    "hanya mau berbagi dengan teman dekat",
+    "menghabiskan uang saku untuk jajan berlebihan"
    ],
    "m": [
     null,
@@ -131,7 +131,7 @@
     "PPKN-sikap-keliru-dianggap-baik",
     "PPKN-sikap-keliru-dianggap-baik"
    ],
-   "e": "Bergiliran memakai mainan sekolah adalah sikap adil, sesuai sila kelima."
+   "e": "Sedekah kepada teman yang kurang mampu adalah contoh penerapan sila kelima di sekolah."
   },
   {
    "id": "P07",
@@ -217,7 +217,7 @@
    "o": [
     "seluruh rakyat Indonesia bersatu dan bernaung bersama",
     "kita percaya dan bertakwa kepada Tuhan Yang Maha Esa",
-    "sesama manusia saling menyayangi dan saling membantu",
+    "semua manusia sama derajatnya, serta memiliki hak dan kewajiban",
     "kebutuhan pangan dan sandang rakyat terpenuhi secara adil"
    ],
    "m": [
@@ -245,7 +245,7 @@
     null,
     null
    ],
-   "e": "Tanggal 1 Juni adalah Hari Lahir Pancasila. Hari Kesaktian Pancasila diperingati 1 Oktober."
+   "e": "Tanggal 1 Juni diperingati sebagai Hari Lahir Pancasila."
   },
   {
    "id": "P13",
@@ -270,7 +270,7 @@
    "id": "P14",
    "sub": "Karakter perumus Pancasila",
    "lv": "C1",
-   "q": "Ir. Sukarno, Mr. Muhammad Yamin, dan Mr. Soepomo sangat mencintai bangsa dan negaranya. Karakter ini disebut ....",
+   "q": "Ir. Sukarno, Mohammad Yamin, dan Soepomo sangat mencintai bangsa dan negaranya. Karakter ini disebut ....",
    "o": [
     "cinta tanah air",
     "cinta diri sendiri",
@@ -690,9 +690,9 @@
    "id": "I36",
    "sub": "Lambang dan bunyi sila Pancasila",
    "lv": "C1",
-   "q": "Perhatikan lambang ini. Lengkapi bunyi sila yang dilambangkan oleh gambar tersebut: \".... yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan\"<div style=\"margin-top:8px\"><svg viewBox=\"0 0 100 100\" width=\"110\" height=\"110\" role=\"img\" aria-label=\"lambang sila\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"10\" fill=\"#c62828\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M30 34 Q14 28 14 12 Q22 26 36 28 Z\" fill=\"#1f1f1f\"/><path d=\"M70 34 Q86 28 86 12 Q78 26 64 28 Z\" fill=\"#1f1f1f\"/><path d=\"M30 30 Q50 20 70 30 Q74 56 62 78 Q50 88 38 78 Q26 56 30 30 Z\" fill=\"#1f1f1f\"/><path d=\"M22 36 L32 40 L30 46 Z M78 36 L68 40 L70 46 Z\" fill=\"#1f1f1f\"/><circle cx=\"42\" cy=\"46\" r=\"3\" fill=\"#fff\"/><circle cx=\"58\" cy=\"46\" r=\"3\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"74\" rx=\"9\" ry=\"5\" fill=\"#444\"/></svg></div>",
+   "q": "Perhatikan lambang ini. Lengkapi bunyi sila yang dilambangkan oleh gambar tersebut: \".... yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan perwakilan\"<div style=\"margin-top:8px\"><svg viewBox=\"0 0 100 100\" width=\"110\" height=\"110\" role=\"img\" aria-label=\"lambang sila\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"10\" fill=\"#c62828\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M30 34 Q14 28 14 12 Q22 26 36 28 Z\" fill=\"#1f1f1f\"/><path d=\"M70 34 Q86 28 86 12 Q78 26 64 28 Z\" fill=\"#1f1f1f\"/><path d=\"M30 30 Q50 20 70 30 Q74 56 62 78 Q50 88 38 78 Q26 56 30 30 Z\" fill=\"#1f1f1f\"/><path d=\"M22 36 L32 40 L30 46 Z M78 36 L68 40 L70 46 Z\" fill=\"#1f1f1f\"/><circle cx=\"42\" cy=\"46\" r=\"3\" fill=\"#fff\"/><circle cx=\"58\" cy=\"46\" r=\"3\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"74\" rx=\"9\" ry=\"5\" fill=\"#444\"/></svg></div>",
    "a": "kerakyatan",
-   "e": "Gambar itu adalah kepala banteng, lambang sila keempat: \"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan\".",
+   "e": "Gambar itu adalah kepala banteng, lambang sila keempat: \"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan perwakilan\".",
    "k": [
     "kerakyatan"
    ],

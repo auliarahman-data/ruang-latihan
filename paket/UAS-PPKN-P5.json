@@ -6,7 +6,7 @@
  "bab": "UAS",
  "judulBab": "Latihan UAS Semester 1",
  "paket": 5,
- "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 (belum difoto) dan Bab 2 hlm. 31-63",
+ "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 hlm. 1-27 (dicocokkan dengan foto 2 Des 2026) dan Bab 2 hlm. 31-63",
  "dibuat": "2026-11-23",
  "uji": false,
  "mk": {
@@ -26,9 +26,9 @@
    "q": "Lambang sila kelima Pancasila adalah ....",
    "o": [
     "padi dan kapas",
-    "rantai",
+    "rantai emas",
     "kepala banteng",
-    "bintang"
+    "bintang emas"
    ],
    "m": [
     null,
@@ -44,7 +44,7 @@
    "lv": "C1",
    "q": "Bunyi sila keempat Pancasila: \"Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam ....\"",
    "o": [
-    "permusyawaratan/perwakilan",
+    "permusyawaratan perwakilan",
     "persatuan dan kesatuan",
     "keadilan dan kemakmuran",
     "kemanusiaan yang beradab"
@@ -55,7 +55,7 @@
     "PPKN-lambang-sila-tertukar",
     "PPKN-lambang-sila-tertukar"
    ],
-   "e": "Sila keempat: Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan."
+   "e": "Sila keempat: Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan perwakilan."
   },
   {
    "id": "P03",
@@ -196,7 +196,7 @@
    "lv": "C3",
    "q": "Hasil musyawarah kelas harus dilaksanakan dengan ....",
    "o": [
-    "penuh tanggung jawab",
+    "ikhlas dan penuh tanggung jawab",
     "terpaksa dan menggerutu",
     "sesuka hati",
     "hanya jika kita setuju"
@@ -207,7 +207,7 @@
     "PPKN-sikap-keliru-dianggap-baik",
     "PPKN-sikap-keliru-dianggap-baik"
    ],
-   "e": "Keputusan musyawarah dilaksanakan bersama dengan penuh tanggung jawab."
+   "e": "Hasil musyawarah diterima dan dijalankan dengan ikhlas."
   },
   {
    "id": "P11",
@@ -215,7 +215,7 @@
    "lv": "C2",
    "q": "Perhatikan gambar lambang sila berikut. Lambang ini bermakna ....<div style=\"margin-top:8px\"><svg viewBox=\"0 0 100 100\" width=\"110\" height=\"110\" role=\"img\" aria-label=\"lambang sila\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"10\" fill=\"#c62828\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"76.0\" cy=\"50.0\" r=\"6\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><rect x=\"66.5\" y=\"57.0\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><circle cx=\"63.0\" cy=\"72.5\" r=\"6\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><rect x=\"44.0\" y=\"70.0\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><circle cx=\"37.0\" cy=\"72.5\" r=\"6\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><rect x=\"21.5\" y=\"57.0\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><circle cx=\"24.0\" cy=\"50.0\" r=\"6\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><rect x=\"21.5\" y=\"31.0\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><circle cx=\"37.0\" cy=\"27.5\" r=\"6\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><rect x=\"44.0\" y=\"18.0\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><circle cx=\"63.0\" cy=\"27.5\" r=\"6\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><rect x=\"66.5\" y=\"31.0\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/></svg></div>",
    "o": [
-    "sesama manusia saling menyayangi dan saling membantu",
+    "semua manusia sama derajatnya, serta memiliki hak dan kewajiban",
     "seluruh rakyat Indonesia bersatu dan bernaung bersama",
     "rakyat berkumpul untuk bermusyawarah mengambil keputusan",
     "kebutuhan pangan dan sandang rakyat terpenuhi secara adil"
@@ -226,18 +226,18 @@
     "PPKN-lambang-sila-tertukar",
     "PPKN-lambang-sila-tertukar"
    ],
-   "e": "Gambar itu adalah rantai, lambang sila kedua. Maknanya: sesama manusia saling menyayangi dan saling membantu."
+   "e": "Gambar itu adalah rantai, lambang sila kedua. Maknanya: semua manusia sama derajatnya, serta memiliki hak dan kewajiban."
   },
   {
    "id": "P12",
    "sub": "Karakter perumus Pancasila",
    "lv": "C1",
-   "q": "Hari Kesaktian Pancasila diperingati tanggal 1 Oktober, sedangkan Hari Lahir Pancasila diperingati tanggal ....",
+   "q": "Ir. Sukarno mengusulkan nama Pancasila dalam sidang pertama BPUPK pada tanggal ....",
    "o": [
-    "1 Juni",
-    "1 Mei",
-    "17 Agustus",
-    "10 November"
+    "1 Juni 1945",
+    "22 Juni 1945",
+    "18 Agustus 1945",
+    "17 Agustus 1945"
    ],
    "m": [
     null,
@@ -245,7 +245,7 @@
     null,
     null
    ],
-   "e": "Hari Lahir Pancasila diperingati setiap 1 Juni."
+   "e": "Ir. Sukarno mengusulkan nama Pancasila pada 1 Juni 1945. Karena itu, 1 Juni diperingati sebagai Hari Lahir Pancasila."
   },
   {
    "id": "P13",
@@ -272,7 +272,7 @@
    "lv": "C1",
    "q": "Para perumus Pancasila bekerja keras dan tidak berhenti sebelum dasar negara selesai dirumuskan. Karakter ini disebut ....",
    "o": [
-    "pantang menyerah",
+    "tidak mudah menyerah",
     "mudah putus asa",
     "malas bekerja",
     "suka menunda"
@@ -283,7 +283,7 @@
     "PPKN-sikap-keliru-dianggap-baik",
     "PPKN-sikap-keliru-dianggap-baik"
    ],
-   "e": "Terus bekerja sampai tugas selesai disebut pantang menyerah."
+   "e": "Terus bekerja sampai tugas selesai disebut tidak mudah menyerah."
   },
   {
    "id": "P15",

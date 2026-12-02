@@ -6,7 +6,7 @@
  "bab": "UAS",
  "judulBab": "Latihan UAS Semester 1",
  "paket": 1,
- "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 (belum difoto) dan Bab 2 hlm. 31-63",
+ "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 hlm. 1-27 (dicocokkan dengan foto 2 Des 2026) dan Bab 2 hlm. 31-63",
  "dibuat": "2026-11-23",
  "uji": false,
  "mk": {
@@ -25,8 +25,8 @@
    "lv": "C1",
    "q": "Lambang sila pertama Pancasila adalah ....",
    "o": [
-    "bintang",
-    "rantai",
+    "bintang emas",
+    "rantai emas",
     "pohon beringin",
     "kepala banteng"
    ],
@@ -36,7 +36,7 @@
     "PPKN-lambang-sila-tertukar",
     "PPKN-lambang-sila-tertukar"
    ],
-   "e": "Sila pertama dilambangkan dengan bintang."
+   "e": "Sila pertama dilambangkan dengan bintang berwarna emas."
   },
   {
    "id": "P02",
@@ -217,7 +217,7 @@
    "o": [
     "rakyat berkumpul untuk bermusyawarah mengambil keputusan",
     "kita percaya dan bertakwa kepada Tuhan Yang Maha Esa",
-    "sesama manusia saling menyayangi dan saling membantu",
+    "semua manusia sama derajatnya, serta memiliki hak dan kewajiban",
     "seluruh rakyat Indonesia bersatu dan bernaung bersama"
    ],
    "m": [
@@ -706,7 +706,7 @@
    "lv": "C3",
    "q": "Perhatikan gambar. Musyawarah keluarga pada gambar adalah pengamalan sila ke-.... Pancasila. (tulis angkanya)<div style=\"margin-top:8px;padding:10px 12px;border-radius:12px;background:var(--warn-soft);border:1px dashed var(--sun)\">🖼️ <b>Gambar:</b> Ayah, Bunda, dan anak-anak duduk bersama. Setiap orang menyampaikan usul tempat liburan, lalu mereka memutuskan bersama.</div>",
    "a": "4",
-   "e": "Musyawarah adalah pengamalan sila keempat: Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan.",
+   "e": "Musyawarah adalah pengamalan sila keempat: Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan perwakilan.",
    "n": 4
   },
   {

@@ -6,7 +6,7 @@
  "bab": "UAS",
  "judulBab": "Latihan UAS Semester 1",
  "paket": 3,
- "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 (belum difoto) dan Bab 2 hlm. 31-63",
+ "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 hlm. 1-27 (dicocokkan dengan foto 2 Des 2026) dan Bab 2 hlm. 31-63",
  "dibuat": "2026-11-23",
  "uji": false,
  "mk": {
@@ -101,10 +101,10 @@
    "lv": "C2",
    "q": "Contoh pengamalan sila ketiga di sekolah adalah ....",
    "o": [
-    "mengikuti upacara bendera dengan tertib",
-    "bercanda saat upacara bendera",
-    "bersembunyi di kantin saat upacara",
-    "duduk di kelas saat teman-teman upacara"
+    "semangat mempelajari tarian daerah lain",
+    "menertawakan tarian dari daerah teman",
+    "hanya mau mengenal budaya daerah sendiri",
+    "tidak mau menonton pertunjukan budaya daerah lain"
    ],
    "m": [
     null,
@@ -112,7 +112,7 @@
     "PPKN-sikap-keliru-dianggap-baik",
     "PPKN-sikap-keliru-dianggap-baik"
    ],
-   "e": "Mengikuti upacara bendera dengan tertib menunjukkan cinta tanah air, sesuai sila ketiga."
+   "e": "Semangat mempelajari budaya daerah lain, seperti tarian dan alat musik tradisional, adalah penerapan sila ketiga di sekolah."
   },
   {
    "id": "P06",
@@ -156,7 +156,7 @@
    "id": "P08",
    "sub": "Pengamalan sila Pancasila",
    "lv": "C2",
-   "q": "Tidak boros dan suka bekerja keras adalah pengamalan sila ....",
+   "q": "Hidup hemat dan tidak boros adalah pengamalan sila ....",
    "o": [
     "kelima",
     "pertama",
@@ -169,7 +169,7 @@
     "PPKN-sila-pengamalan-tertukar",
     "PPKN-sila-pengamalan-tertukar"
    ],
-   "e": "Tidak boros dan bekerja keras adalah pengamalan sila kelima."
+   "e": "Hidup hemat dan tidak boros adalah pengamalan sila kelima."
   },
   {
    "id": "P09",
@@ -384,9 +384,9 @@
    "id": "P20",
    "sub": "Aturan di sekolah dan di rumah",
    "lv": "C2",
-   "q": "Aturan \"Kembalikan alat olahraga ke tempatnya setelah dipakai\" berlaku di ....",
+   "q": "Aturan \"Makan dengan tangan kanan dan antre saat membeli jajanan\" berlaku di ....",
    "o": [
-    "lapangan olahraga sekolah",
+    "kantin sekolah",
     "perpustakaan sekolah",
     "musala sekolah",
     "toilet sekolah"
@@ -397,7 +397,7 @@
     null,
     null
    ],
-   "e": "Alat olahraga dipakai di lapangan olahraga, lalu dikembalikan ke tempatnya."
+   "e": "Membeli dan makan jajanan dilakukan di kantin, jadi aturan itu berlaku di kantin sekolah."
   },
   {
    "id": "P21",
