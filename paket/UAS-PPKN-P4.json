@@ -6,7 +6,7 @@
  "bab": "UAS",
  "judulBab": "Latihan UAS Semester 1",
  "paket": 4,
- "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 (belum difoto) dan Bab 2 hlm. 31-63",
+ "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 hlm. 1-27 (dicocokkan dengan foto 2 Des 2026, termasuk makna lambang hlm. 4-9) dan Bab 2 hlm. 31-63",
  "dibuat": "2026-11-23",
  "uji": false,
  "mk": {
@@ -216,9 +216,9 @@
    "q": "Gambar di bawah ini adalah salah satu lambang sila Pancasila. Maknanya adalah ....<div style=\"margin-top:8px\"><svg viewBox=\"0 0 100 100\" width=\"110\" height=\"110\" role=\"img\" aria-label=\"lambang sila\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"10\" fill=\"#1f1f1f\" stroke=\"#555\" stroke-width=\"2\"/><polygon points=\"50,14 59,40 87,40 64,56 73,83 50,66 27,83 36,56 13,40 41,40\" fill=\"#f4c20d\"/></svg></div>",
    "o": [
     "kita percaya dan bertakwa kepada Tuhan Yang Maha Esa",
-    "sesama manusia saling menyayangi dan saling membantu",
-    "rakyat berkumpul untuk bermusyawarah mengambil keputusan",
-    "kebutuhan pangan dan sandang rakyat terpenuhi secara adil"
+    "semua manusia sama derajatnya, serta memiliki hak dan kewajiban",
+    "rakyat suka berkumpul dan bermusyawarah mengambil keputusan",
+    "pangan dan sandang, yaitu kebutuhan dasar manusia"
    ],
    "m": [
     null,
@@ -403,12 +403,12 @@
    "id": "P21",
    "sub": "Aturan di sekolah dan di rumah",
    "lv": "C2",
-   "q": "Manfaat menaati aturan tidak membawa mainan ke sekolah adalah ....",
+   "q": "Manfaat menaati aturan tidak membuang tisu ke lubang kloset adalah ....",
    "o": [
-    "murid dapat fokus belajar",
-    "murid sering berebut mainan",
-    "kelas menjadi ramai",
-    "murid lupa mengerjakan tugas"
+    "kloset tidak tersumbat",
+    "toilet menjadi bau",
+    "air toilet cepat habis",
+    "lantai toilet jadi licin"
    ],
    "m": [
     null,
@@ -416,7 +416,7 @@
     "PPKN-tujuan-aturan",
     "PPKN-tujuan-aturan"
    ],
-   "e": "Tanpa mainan, murid lebih fokus belajar di kelas."
+   "e": "Tisu yang dibuang ke kloset bisa membuat kloset tersumbat. Tisu dibuang ke tempat sampah."
   },
   {
    "id": "P22",
