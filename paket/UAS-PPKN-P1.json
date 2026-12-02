@@ -6,7 +6,7 @@
  "bab": "UAS",
  "judulBab": "Latihan UAS Semester 1",
  "paket": 1,
- "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 hlm. 1-27 (dicocokkan dengan foto 2 Des 2026) dan Bab 2 hlm. 31-63",
+ "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 hlm. 1-27 (dicocokkan dengan foto 2 Des 2026, termasuk makna lambang hlm. 4-9) dan Bab 2 hlm. 31-63",
  "dibuat": "2026-11-23",
  "uji": false,
  "mk": {
@@ -215,10 +215,10 @@
    "lv": "C2",
    "q": "Perhatikan lambang di bawah ini. Makna lambang tersebut adalah ....<div style=\"margin-top:8px\"><svg viewBox=\"0 0 100 100\" width=\"110\" height=\"110\" role=\"img\" aria-label=\"lambang sila\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"10\" fill=\"#c62828\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M30 34 Q14 28 14 12 Q22 26 36 28 Z\" fill=\"#1f1f1f\"/><path d=\"M70 34 Q86 28 86 12 Q78 26 64 28 Z\" fill=\"#1f1f1f\"/><path d=\"M30 30 Q50 20 70 30 Q74 56 62 78 Q50 88 38 78 Q26 56 30 30 Z\" fill=\"#1f1f1f\"/><path d=\"M22 36 L32 40 L30 46 Z M78 36 L68 40 L70 46 Z\" fill=\"#1f1f1f\"/><circle cx=\"42\" cy=\"46\" r=\"3\" fill=\"#fff\"/><circle cx=\"58\" cy=\"46\" r=\"3\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"74\" rx=\"9\" ry=\"5\" fill=\"#444\"/></svg></div>",
    "o": [
-    "rakyat berkumpul untuk bermusyawarah mengambil keputusan",
+    "rakyat suka berkumpul dan bermusyawarah mengambil keputusan",
     "kita percaya dan bertakwa kepada Tuhan Yang Maha Esa",
     "semua manusia sama derajatnya, serta memiliki hak dan kewajiban",
-    "seluruh rakyat Indonesia bersatu dan bernaung bersama"
+    "persatuan Indonesia kokoh dan tidak mudah dirobohkan"
    ],
    "m": [
     null,
@@ -226,7 +226,7 @@
     "PPKN-lambang-sila-tertukar",
     "PPKN-lambang-sila-tertukar"
    ],
-   "e": "Gambar itu adalah kepala banteng, lambang sila keempat. Maknanya: rakyat berkumpul untuk bermusyawarah mengambil keputusan."
+   "e": "Gambar itu adalah kepala banteng, lambang sila keempat. Maknanya: rakyat suka berkumpul dan bermusyawarah mengambil keputusan."
   },
   {
    "id": "P12",

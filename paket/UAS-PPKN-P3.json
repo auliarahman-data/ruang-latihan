@@ -6,7 +6,7 @@
  "bab": "UAS",
  "judulBab": "Latihan UAS Semester 1",
  "paket": 3,
- "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 hlm. 1-27 (dicocokkan dengan foto 2 Des 2026) dan Bab 2 hlm. 31-63",
+ "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 hlm. 1-27 (dicocokkan dengan foto 2 Des 2026, termasuk makna lambang hlm. 4-9) dan Bab 2 hlm. 31-63",
  "dibuat": "2026-11-23",
  "uji": false,
  "mk": {
@@ -215,10 +215,10 @@
    "lv": "C2",
    "q": "Apa makna lambang sila pada gambar ini? Maknanya adalah ....<div style=\"margin-top:8px\"><svg viewBox=\"0 0 100 100\" width=\"110\" height=\"110\" role=\"img\" aria-label=\"lambang sila\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"10\" fill=\"#ffffff\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M30 16 L30 90\" stroke=\"#a1887f\" stroke-width=\"2\"/><ellipse cx=\"25\" cy=\"20\" rx=\"5\" ry=\"3.5\" fill=\"#e6b800\"/><ellipse cx=\"35\" cy=\"28\" rx=\"5\" ry=\"3.5\" fill=\"#e6b800\"/><ellipse cx=\"25\" cy=\"36\" rx=\"5\" ry=\"3.5\" fill=\"#e6b800\"/><ellipse cx=\"35\" cy=\"44\" rx=\"5\" ry=\"3.5\" fill=\"#e6b800\"/><ellipse cx=\"25\" cy=\"52\" rx=\"5\" ry=\"3.5\" fill=\"#e6b800\"/><ellipse cx=\"35\" cy=\"60\" rx=\"5\" ry=\"3.5\" fill=\"#e6b800\"/><ellipse cx=\"25\" cy=\"68\" rx=\"5\" ry=\"3.5\" fill=\"#e6b800\"/><ellipse cx=\"35\" cy=\"76\" rx=\"5\" ry=\"3.5\" fill=\"#e6b800\"/><path d=\"M70 16 L70 92\" stroke=\"#4caf50\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"20\" r=\"6\" fill=\"#fff\" stroke=\"#9e9e9e\"/><path d=\"M64 26 L76 26\" stroke=\"#4caf50\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"35\" r=\"6\" fill=\"#fff\" stroke=\"#9e9e9e\"/><path d=\"M64 41 L76 41\" stroke=\"#4caf50\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"50\" r=\"6\" fill=\"#fff\" stroke=\"#9e9e9e\"/><path d=\"M64 56 L76 56\" stroke=\"#4caf50\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"65\" r=\"6\" fill=\"#fff\" stroke=\"#9e9e9e\"/><path d=\"M64 71 L76 71\" stroke=\"#4caf50\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"80\" r=\"6\" fill=\"#fff\" stroke=\"#9e9e9e\"/><path d=\"M64 86 L76 86\" stroke=\"#4caf50\" stroke-width=\"2\"/></svg></div>",
    "o": [
-    "kebutuhan pangan dan sandang rakyat terpenuhi secara adil",
+    "pangan dan sandang, yaitu kebutuhan dasar manusia",
     "kita percaya dan bertakwa kepada Tuhan Yang Maha Esa",
-    "seluruh rakyat Indonesia bersatu dan bernaung bersama",
-    "rakyat berkumpul untuk bermusyawarah mengambil keputusan"
+    "persatuan Indonesia kokoh dan tidak mudah dirobohkan",
+    "rakyat suka berkumpul dan bermusyawarah mengambil keputusan"
    ],
    "m": [
     null,
@@ -226,7 +226,7 @@
     "PPKN-lambang-sila-tertukar",
     "PPKN-lambang-sila-tertukar"
    ],
-   "e": "Gambar itu adalah padi dan kapas, lambang sila kelima. Maknanya: kebutuhan pangan dan sandang rakyat terpenuhi secara adil."
+   "e": "Gambar itu adalah padi dan kapas, lambang sila kelima. Maknanya: pangan dan sandang, yaitu kebutuhan dasar manusia."
   },
   {
    "id": "P12",

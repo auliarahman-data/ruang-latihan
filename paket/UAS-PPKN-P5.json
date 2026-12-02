@@ -6,7 +6,7 @@
  "bab": "UAS",
  "judulBab": "Latihan UAS Semester 1",
  "paket": 5,
- "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 hlm. 1-27 (dicocokkan dengan foto 2 Des 2026) dan Bab 2 hlm. 31-63",
+ "sumber": "Kisi-kisi ASAS Semester 1 Pancasila kelas III TA 2026-2027 no. 1-40; Pendidikan Pancasila SDBI kelas III Bab 1 hlm. 1-27 (dicocokkan dengan foto 2 Des 2026, termasuk makna lambang hlm. 4-9) dan Bab 2 hlm. 31-63",
  "dibuat": "2026-11-23",
  "uji": false,
  "mk": {
@@ -216,9 +216,9 @@
    "q": "Perhatikan gambar lambang sila berikut. Lambang ini bermakna ....<div style=\"margin-top:8px\"><svg viewBox=\"0 0 100 100\" width=\"110\" height=\"110\" role=\"img\" aria-label=\"lambang sila\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"10\" fill=\"#c62828\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"76.0\" cy=\"50.0\" r=\"6\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><rect x=\"66.5\" y=\"57.0\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><circle cx=\"63.0\" cy=\"72.5\" r=\"6\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><rect x=\"44.0\" y=\"70.0\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><circle cx=\"37.0\" cy=\"72.5\" r=\"6\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><rect x=\"21.5\" y=\"57.0\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><circle cx=\"24.0\" cy=\"50.0\" r=\"6\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><rect x=\"21.5\" y=\"31.0\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><circle cx=\"37.0\" cy=\"27.5\" r=\"6\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><rect x=\"44.0\" y=\"18.0\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><circle cx=\"63.0\" cy=\"27.5\" r=\"6\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/><rect x=\"66.5\" y=\"31.0\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#f4c20d\" stroke-width=\"3.5\"/></svg></div>",
    "o": [
     "semua manusia sama derajatnya, serta memiliki hak dan kewajiban",
-    "seluruh rakyat Indonesia bersatu dan bernaung bersama",
-    "rakyat berkumpul untuk bermusyawarah mengambil keputusan",
-    "kebutuhan pangan dan sandang rakyat terpenuhi secara adil"
+    "persatuan Indonesia kokoh dan tidak mudah dirobohkan",
+    "rakyat suka berkumpul dan bermusyawarah mengambil keputusan",
+    "pangan dan sandang, yaitu kebutuhan dasar manusia"
    ],
    "m": [
     null,
