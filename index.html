@@ -379,11 +379,11 @@ setInterval(function () { if (lsGet("rl-pending", []).length) { if (!db) connect
 var MAPEL_ORDER = ["Matematika", "IPAS", "Bahasa Indonesia", "Pendidikan Pancasila", "Bahasa Inggris", "Bahasa Arab", "Al-Qur'an", "Al-Qur'an Hadis", "PAI", "Akidah Akhlak", "Fikih", "SKI", "Seni Budaya"];
 /* Folder "Latihan UAS": paket berawalan UAS- (atau folder "Latihan UAS") tampil terpisah dari paket per bab. */
 function isUAS(p) { return !!p && (String(p.paketId || p.id || "").indexOf("UAS-") === 0 || p.folder === "Latihan UAS" || p.bab === "UAS"); }
-/* Folder "Kelas VIII": paket dengan kelas 8 (atau folder "Kelas VIII"), dikelompokkan per hari (bab = nomor hari). */
+/* Folder "Kelas VIII": paket dengan kelas 8 (atau folder "Kelas VIII"), dikelompokkan per bab. */
 function isK8(p) { return !!p && (Number(p.kelas) === 8 || p.folder === "Kelas VIII"); }
 function folderOf(p) { return isK8(p) ? "k8" : (isUAS(p) ? "uas" : "bab"); }
 var FOLDER_HASH = { bab: "", uas: "#uas", k8: "#k8" };
-function babLabel(a) { return isK8(a) ? "Hari " + a.bab : (isUAS(a) ? "Latihan UAS" : "Bab " + a.bab); }
+function babLabel(a) { return isUAS(a) ? "Latihan UAS" : "Bab " + a.bab; }
 function paketLabel(p) { return "Paket " + p.paket + (p.label ? " (" + p.label + ")" : ""); }
 var FOLDER = "bab";
 function homeHash() { return FOLDER_HASH[Q ? folderOf(Q.p) : FOLDER] || ""; }
@@ -429,7 +429,7 @@ function renderHome() {
     h += '<div class="sec"><h2><span class="dot" aria-hidden="true"></span>' + esc(g) + '</h2>';
     Object.keys(babs).sort(function (a, b) { return (parseInt(a) || 0) - (parseInt(b) || 0) || a.localeCompare(b); }).forEach(function (k) {
       var ps = babs[k].sort(function (a, b) { return a.paket - b.paket; }), p0 = ps[0];
-      h += '<div class="bab"><h3>' + (p0.uji || isUAS(p0) || isK8(p0) ? "" : "<small>" + esc(babLabel(p0)) + "</small>") + esc(p0.judulBab) + '</h3>';
+      h += '<div class="bab"><h3>' + (p0.uji || isUAS(p0) ? "" : "<small>" + esc(babLabel(p0)) + "</small>") + esc(p0.judulBab) + '</h3>';
       if (p0.uji) h += '<p class="note" style="margin:-4px 2px 10px">Kerjakan sekali untuk memastikan nilai tersimpan. Tidak dihitung dalam rekap.</p>';
       h += '<div class="pk">';
       ps.forEach(function (p) {
