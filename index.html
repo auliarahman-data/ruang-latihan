@@ -70,7 +70,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 800; line-height: 1.15; m
 .empty { background: var(--card); border: 2px dashed var(--line); border-radius: 20px; padding: 22px 18px; text-align: center; color: var(--muted); }
 .empty b { display: block; color: var(--ink); font-family: var(--display); font-size: 20px; margin-bottom: 4px; }
 .foot { margin-top: 30px; text-align: center; }
-.tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+.tabs { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 18px; }
 .tab { display: flex; align-items: center; gap: 10px; text-align: left; background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 12px 14px; font: inherit; color: var(--ink); cursor: pointer; -webkit-tap-highlight-color: transparent; min-height: 64px; box-shadow: var(--shadow); }
 .tab svg { width: 30px; height: 30px; flex: 0 0 auto; }
 .tab b { display: block; font-family: var(--display); font-size: 18px; line-height: 1.15; }
@@ -379,9 +379,14 @@ setInterval(function () { if (lsGet("rl-pending", []).length) { if (!db) connect
 var MAPEL_ORDER = ["Matematika", "IPAS", "Bahasa Indonesia", "Pendidikan Pancasila", "Bahasa Inggris", "Bahasa Arab", "Al-Qur'an", "Al-Qur'an Hadis", "PAI", "Akidah Akhlak", "Fikih", "SKI", "Seni Budaya"];
 /* Folder "Latihan UAS": paket berawalan UAS- (atau folder "Latihan UAS") tampil terpisah dari paket per bab. */
 function isUAS(p) { return !!p && (String(p.paketId || p.id || "").indexOf("UAS-") === 0 || p.folder === "Latihan UAS" || p.bab === "UAS"); }
-function babLabel(a) { return isUAS(a) ? "Latihan UAS" : "Bab " + a.bab; }
+/* Folder "Kelas VIII": paket dengan kelas 8 (atau folder "Kelas VIII"), dikelompokkan per hari (bab = nomor hari). */
+function isK8(p) { return !!p && (Number(p.kelas) === 8 || p.folder === "Kelas VIII"); }
+function folderOf(p) { return isK8(p) ? "k8" : (isUAS(p) ? "uas" : "bab"); }
+var FOLDER_HASH = { bab: "", uas: "#uas", k8: "#k8" };
+function babLabel(a) { return isK8(a) ? "Hari " + a.bab : (isUAS(a) ? "Latihan UAS" : "Bab " + a.bab); }
+function paketLabel(p) { return "Paket " + p.paket + (p.label ? " (" + p.label + ")" : ""); }
 var FOLDER = "bab";
-function homeHash() { return (Q && isUAS(Q.p)) || (!Q && FOLDER === "uas") ? "#uas" : ""; }
+function homeHash() { return FOLDER_HASH[Q ? folderOf(Q.p) : FOLDER] || ""; }
 function statsFor(pid) {
   if (!attemptsLoaded) {
     var pq = lsGet("rl-pending", []).filter(function (a) { return a.paketId === pid; });
@@ -397,23 +402,24 @@ function statsFor(pid) {
 }
 function folderIcon(c) { return '<svg viewBox="0 0 30 30" aria-hidden="true"><path d="M3 8a3 3 0 0 1 3-3h6l3 3h9a3 3 0 0 1 3 3v11a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z" fill="' + c + '"/></svg>'; }
 function renderTabs() {
-  var nb = PAKETS.filter(function (p) { return !isUAS(p); }).length, nu = PAKETS.filter(isUAS).length;
+  var cnt = { bab: 0, uas: 0, k8: 0 }; PAKETS.forEach(function (p) { cnt[folderOf(p)]++; }); var nb = cnt.bab, nu = cnt.uas;
   $("homeTabs").innerHTML =
     '<button class="tab" type="button" role="tab" data-f="bab" aria-selected="' + (FOLDER === "bab") + '">' + folderIcon("var(--pri)") + '<span><b>Latihan per Bab</b><small>' + nb + ' paket</small></span></button>' +
-    '<button class="tab" type="button" role="tab" data-f="uas" aria-selected="' + (FOLDER === "uas") + '">' + folderIcon("var(--sun)") + '<span><b>Latihan UAS</b><small>' + (nu ? nu + " paket" : "Segera hadir") + '</small></span></button>';
+    '<button class="tab" type="button" role="tab" data-f="uas" aria-selected="' + (FOLDER === "uas") + '">' + folderIcon("var(--sun)") + '<span><b>Latihan UAS</b><small>' + (nu ? nu + " paket" : "Segera hadir") + '</small></span></button>' +
+    (cnt.k8 ? '<button class="tab" type="button" role="tab" data-f="k8" aria-selected="' + (FOLDER === "k8") + '">' + folderIcon("var(--ok)") + '<span><b>Kelas VIII</b><small>' + cnt.k8 + ' paket</small></span></button>' : "");
 }
-$("homeTabs").addEventListener("click", function (e) { var b = e.target.closest(".tab"); if (b) location.hash = b.getAttribute("data-f") === "uas" ? "#uas" : ""; });
+$("homeTabs").addEventListener("click", function (e) { var b = e.target.closest(".tab"); if (b) location.hash = FOLDER_HASH[b.getAttribute("data-f")] || ""; });
 function renderHome() {
   renderTabs();
   var uas = FOLDER === "uas";
   var groups = {};
-  PAKETS.forEach(function (p) { if (isUAS(p) !== uas) return; var g = p.uji ? "Uji coba" : p.mapel; (groups[g] = groups[g] || []).push(p); });
+  PAKETS.forEach(function (p) { if (folderOf(p) !== FOLDER) return; var g = p.uji ? "Uji coba" : p.mapel; (groups[g] = groups[g] || []).push(p); });
   var names = Object.keys(groups).sort(function (a, b) {
     var ia = a === "Uji coba" ? 999 : (MAPEL_ORDER.indexOf(a) < 0 ? 500 : MAPEL_ORDER.indexOf(a));
     var ib = b === "Uji coba" ? 999 : (MAPEL_ORDER.indexOf(b) < 0 ? 500 : MAPEL_ORDER.indexOf(b));
     return ia - ib || a.localeCompare(b);
   });
-  var real = PAKETS.filter(function (p) { return !p.uji && isUAS(p) === uas; }).length;
+  var real = PAKETS.filter(function (p) { return !p.uji && folderOf(p) === FOLDER; }).length;
   var h = "";
   if (!real) h += uas ? '<div class="sec"><div class="empty"><b>Paket Latihan UAS sedang disiapkan</b>Setiap pelajaran akan punya Paket 1 sampai 5 di sini.</div></div>'
     : '<div class="sec"><div class="empty"><b>Paket latihan baru akan muncul di sini</b>Setiap bab yang sedang dipelajari di sekolah akan ditambahkan sebagai paket.</div></div>';
@@ -423,13 +429,13 @@ function renderHome() {
     h += '<div class="sec"><h2><span class="dot" aria-hidden="true"></span>' + esc(g) + '</h2>';
     Object.keys(babs).sort(function (a, b) { return (parseInt(a) || 0) - (parseInt(b) || 0) || a.localeCompare(b); }).forEach(function (k) {
       var ps = babs[k].sort(function (a, b) { return a.paket - b.paket; }), p0 = ps[0];
-      h += '<div class="bab"><h3>' + (p0.uji || isUAS(p0) ? "" : "<small>" + esc(babLabel(p0)) + "</small>") + esc(p0.judulBab) + '</h3>';
+      h += '<div class="bab"><h3>' + (p0.uji || isUAS(p0) || isK8(p0) ? "" : "<small>" + esc(babLabel(p0)) + "</small>") + esc(p0.judulBab) + '</h3>';
       if (p0.uji) h += '<p class="note" style="margin:-4px 2px 10px">Kerjakan sekali untuk memastikan nilai tersimpan. Tidak dihitung dalam rekap.</p>';
       h += '<div class="pk">';
       ps.forEach(function (p) {
         var s = statsFor(p.id);
         var sub = s.n ? '<small class="got">Nilai terakhir ' + s.last + '</small><small>Sudah ' + s.n + '× dikerjakan</small>' : '<small>' + (p.pg.length + p.isian.length) + ' soal</small>';
-        h += '<button class="pkb" type="button" data-p="' + esc(p.id) + '"><span class="n">' + esc(p.paket) + '</span><span><b>Paket ' + esc(p.paket) + '</b>' + sub + '</span></button>';
+        h += '<button class="pkb" type="button" data-p="' + esc(p.id) + '"><span class="n">' + esc(p.paket) + '</span><span><b>' + esc(paketLabel(p)) + '</b>' + sub + '</span></button>';
       });
       h += '</div></div>';
     });
@@ -514,9 +520,9 @@ function kataKeAngka(s) {
   });
   return ada ? total + cur + small : null;
 }
-function checkNum(ans, n) { var s = String(ans).replace(/[.\s]/g, ""); var m = s.match(/-?\d+/); if (m) return Number(m[0]) === n ? 2 : 0; return kataKeAngka(ans) === n ? 2 : 0; }
+function checkNum(ans, n) { var s = String(ans).replace(/[−–]/g, "-").replace(/[.\s]/g, ""); var m = s.match(/-?\d+/); if (m) return Number(m[0]) === n ? 2 : 0; return kataKeAngka(ans) === n ? 2 : 0; }
 function wrongTag(it, ans) {
-  if (!it.w) return null; var n = it.n != null ? String(ans).replace(/[.\s]/g, "").match(/-?\d+/) : null;
+  if (!it.w) return null; var n = it.n != null ? String(ans).replace(/[−–]/g, "-").replace(/[.\s]/g, "").match(/-?\d+/) : null;
   var key = it.n != null ? (n ? String(Number(n[0])) : "") : norm(ans);
   var tag = null; Object.keys(it.w).forEach(function (k) { if ((it.n != null ? k : norm(k)) === key) tag = it.w[k]; }); return tag;
 }
@@ -526,7 +532,7 @@ function openPaket(id) {
   var p = BYID[id]; if (!p) { location.hash = ""; return; }
   Q = { p: p, order: p.pg.map(function (m) { return shuffle(m.o.map(function (_, j) { return j; })); }), start: Date.now(), first: {}, firstAns: {}, changes: {}, submitted: false };
   $("qEyebrow").textContent = p.uji ? "Uji coba" : p.mapel + " · " + babLabel(p);
-  $("qTitle").textContent = (p.uji ? "" : p.judulBab + " · ") + "Paket " + p.paket;
+  $("qTitle").textContent = (p.uji ? "" : p.judulBab + " · ") + paketLabel(p);
   var chips = []; if (p.pg.length) chips.push(p.pg.length + " pilihan ganda"); if (p.isian.length) chips.push(p.isian.length + " isian"); chips.push("Nilai maks. 100");
   $("qChips").innerHTML = chips.map(function (c) { return '<span class="chip">' + esc(c) + "</span>"; }).join("");
   $("qSrc").textContent = p.sumber ? "Materi: " + p.sumber : "";
@@ -776,7 +782,7 @@ function route() {
   var h = location.hash || "";
   if (h.indexOf("#p/") === 0) { var id = decodeURIComponent(h.slice(3)); if (!Q || Q.p.id !== id || Q.submitted) openPaket(id); else show("quiz"); }
   else if (h === "#rekap") { show("rekap"); renderRekap(); if (db) loadAttempts(); else if (dbState !== "connecting" && CFG.API_URL) connect(); window.scrollTo(0, 0); }
-  else { Q = null; FOLDER = h === "#uas" ? "uas" : "bab"; show("home"); renderHome(); if (db) loadAttempts(); window.scrollTo(0, 0); }
+  else { Q = null; FOLDER = h === "#uas" ? "uas" : (h === "#k8" ? "k8" : "bab"); show("home"); renderHome(); if (db) loadAttempts(); window.scrollTo(0, 0); }
 }
 $("toRekap").addEventListener("click", function () { location.hash = "#rekap"; });
 $("rBack").addEventListener("click", function () { location.hash = homeHash(); });

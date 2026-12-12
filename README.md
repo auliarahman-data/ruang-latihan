@@ -28,3 +28,7 @@ Aturan ada di `index.html` (blok "Penilaian isian") dan diuji dengan `node tools
 
 ## Teks Arab (18 Nov 2026)
 Teks Arab di soal dibungkus `<span class="ar" lang="ar" dir="rtl">…</span>`; kelas `.ar` di `index.html` memperbesar huruf (1.5em) agar harakat terbaca dan menjaga satu kalimat tetap utuh. Paket Bahasa Arab: `ARB-G-P1..P4` (bab "Gabungan", dari foto hal 4-9, 20-23, 40-41).
+
+## Folder Kelas VIII
+
+Paket dengan `"kelas": 8` (atau `"folder": "Kelas VIII"`) tampil di tab **Kelas VIII** (`#k8`), dikelompokkan per hari (`bab` = nomor hari). Field opsional `"label"` (misalnya "Pagi"/"Sore") ditampilkan di tombol paket: "Paket 1 (Pagi)". Sumber paket MTK8: `kelas8-mtk/paket_mtk8.py` di folder proyek.
