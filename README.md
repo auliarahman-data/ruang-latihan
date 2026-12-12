@@ -31,4 +31,4 @@ Teks Arab di soal dibungkus `<span class="ar" lang="ar" dir="rtl">…</span>`; k
 
 ## Folder Kelas VIII
 
-Paket dengan `"kelas": 8` (atau `"folder": "Kelas VIII"`) tampil di tab **Kelas VIII** (`#k8`), dikelompokkan per hari (`bab` = nomor hari). Field opsional `"label"` (misalnya "Pagi"/"Sore") ditampilkan di tombol paket: "Paket 1 (Pagi)". Sumber paket MTK8: `kelas8-mtk/paket_mtk8.py` di folder proyek.
+Paket dengan `"kelas": 8` (atau `"folder": "Kelas VIII"`) tampil di tab **Kelas VIII** (`#k8`), dikelompokkan per bab. Field opsional `"label"` (misalnya "Hari 1 Pagi") ditampilkan di tombol paket: "Paket 1 (Hari 1 Pagi)". Sumber paket MTK8: `kelas8-mtk/paket_mtk8.py` di folder proyek.
