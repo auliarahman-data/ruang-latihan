@@ -237,7 +237,7 @@ function loadPakets() {
       return fetch("paket/" + f.file + "?v=" + encodeURIComponent(f.v || "")).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
     }));
   }).then(function (arr) {
-    PAKETS = arr.filter(Boolean); BYID = {}; PAKETS.forEach(function (p) { BYID[p.id] = p; });
+    PAKETS = arr.filter(Boolean).filter(function (p) { return p.halaman !== "smp"; }); BYID = {}; PAKETS.forEach(function (p) { BYID[p.id] = p; });
   }).catch(function () { PAKETS = []; });
 }
 var CFG = window.RL_CONFIG || {};

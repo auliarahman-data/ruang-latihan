@@ -32,3 +32,10 @@ Teks Arab di soal dibungkus `<span class="ar" lang="ar" dir="rtl">…</span>`; k
 ## Folder Kelas VIII
 
 Paket dengan `"kelas": 8` (atau `"folder": "Kelas VIII"`) tampil di tab **Kelas VIII** (`#k8`), dikelompokkan per bab. Field opsional `"label"` (misalnya "Hari 1 Pagi") ditampilkan di tombol paket: "Paket 1 (Hari 1 Pagi)". Sumber paket MTK8: `kelas8-mtk/paket_mtk8.py` di folder proyek.
+
+## Halaman SMP (`smp.html`, 18 Des 2026)
+
+Halaman terpisah untuk kelas VIII, alur **satu topik sampai kuat**: materi (PPT + cheat sheet di `materi/<topik>/`) → Latihan (boleh diulang) → Cek Pemahaman (sekali) → Cek Ulang (terkunci sampai dibuka).
+- Paket SMP memakai `"halaman": "smp"` dan tidak tampil di `index.html`. Field tambahan: `topik`, `noTopik`, `judulTopik`, `jenis` (`latihan`/`cek`), `langkah`, `sekali`, `terkunci`, `ambang` (bawaan 80), `materi` (daftar tautan, di paket pertama topik).
+- Cek dengan `sekali: true` tidak bisa dibuka lagi setelah ada hasil (dari Sheet atau perangkat). Membuka Cek Ulang: ubah `terkunci` menjadi `false`.
+- `smp.html` dibuat dari `index.html` dengan `python3 tools/buat_smp_html.py .`; jalankan ulang setiap kali `index.html` berubah.
