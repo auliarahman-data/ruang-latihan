@@ -414,5 +414,17 @@
 {
 "file": "MTK8-B1-R1.json",
 "v": "8895250c"
+},
+{
+"file": "MTK8-B1-S1-L1.json",
+"v": "d821cd90"
+},
+{
+"file": "MTK8-B1-S1-CA.json",
+"v": "1a2cba08"
+},
+{
+"file": "MTK8-B1-S1-CB.json",
+"v": "c2c49ae1"
 }
 ]

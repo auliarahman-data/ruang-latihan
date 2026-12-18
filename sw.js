@@ -1,6 +1,6 @@
 /* Service worker Ruang Latihan: halaman dan paket tetap bisa dibuka saat internet putus. */
-var CACHE = "rl-v7";
-var CORE = ["./", "index.html", "config.js", "manifest.webmanifest", "icon-180.png", "icon-512.png", "paket/daftar.json"];
+var CACHE = "rl-v8";
+var CORE = ["./", "index.html", "smp.html", "config.js", "manifest.webmanifest", "icon-180.png", "icon-512.png", "paket/daftar.json"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE); }).then(function () { return self.skipWaiting(); }));
